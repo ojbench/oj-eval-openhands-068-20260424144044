@@ -1,0 +1,3 @@
+/usr/local/lib/python3.12/dist-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.5.0) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+API Request failed: 404 Client Error: NOT FOUND for url: https://acm.sjtu.edu.cn/OnlineJudge/api/v1/problem/2677/submit
